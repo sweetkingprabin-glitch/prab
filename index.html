@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Rose Day Sayonita 🌹</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #ff6b81;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.2);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 400px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #ff2e63;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #msg {
+            display: none;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🌹 Happy Rose Day Sayonita 🌹</h1>
+
+    <p>
+        You are the most special person in my life.<br>
+        Your smile makes my world beautiful,<br>
+        and I feel very lucky to have you ❤️
+    </p>
+
+    <button onclick="showMsg()">Click Here 💌</button>
+
+    <div id="msg">
+        Will you always be mine, Sayonita? 💖
+    </div>
+</div>
+
+<script>
+function showMsg() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
